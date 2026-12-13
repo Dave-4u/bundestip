@@ -31,7 +31,7 @@ The app reads the backend address from android/gradle.properties (bundestipBacke
    Windows: venv\Scripts\pip install -r requirements.txt    Mac/Linux: venv/bin/pip install -r requirements.txt
    cd backend
    ..\venv\Scripts\python server.py 8000     (Mac/Linux: ../venv/bin/python server.py 8000)
-   bundestip.db is already filled, so the API works straight away. Check http://localhost:8000 in a browser.
+   bundestip.db is already filled, so the API works straight away. Check http://localhost:8000/api/health in a browser; it should show status ok. Predictions are at /api/predictions.
    To rebuild everything from the raw data first, run ./run_all.sh (Git Bash or Mac/Linux).
 2. Android app:
    Quick test: install android/apk/BundesTip-debug.apk on an Android emulator (drag it onto the emulator window) while the backend is running.

@@ -1,0 +1,114 @@
+{
+ "model": "XGBoost",
+ "count": 9,
+ "predictions": [
+  {
+   "id": 19,
+   "fixture_date": "2026-12-11",
+   "kickoff": "19:30",
+   "home": "Hamburg",
+   "away": "Schalke 04",
+   "p_home": 0.5696,
+   "p_draw": 0.1963,
+   "p_away": 0.234,
+   "model": "XGBoost",
+   "updated": "2026-12-12T21:08:24"
+  },
+  {
+   "id": 20,
+   "fixture_date": "2026-12-12",
+   "kickoff": "14:30",
+   "home": "Dortmund",
+   "away": "Augsburg",
+   "p_home": 0.5478,
+   "p_draw": 0.2644,
+   "p_away": 0.1878,
+   "model": "XGBoost",
+   "updated": "2026-12-12T21:08:24"
+  },
+  {
+   "id": 21,
+   "fixture_date": "2026-12-12",
+   "kickoff": "14:30",
+   "home": "FC Koln",
+   "away": "RB Leipzig",
+   "p_home": 0.22,
+   "p_draw": 0.3403,
+   "p_away": 0.4397,
+   "model": "XGBoost",
+   "updated": "2026-12-12T21:08:24"
+  },
+  {
+   "id": 22,
+   "fixture_date": "2026-12-12",
+   "kickoff": "14:30",
+   "home": "Paderborn",
+   "away": "Elversberg",
+   "p_home": 0.3598,
+   "p_draw": 0.3178,
+   "p_away": 0.3225,
+   "model": "XGBoost",
+   "updated": "2026-12-12T21:08:24"
+  },
+  {
+   "id": 23,
+   "fixture_date": "2026-12-12",
+   "kickoff": "14:30",
+   "home": "Stuttgart",
+   "away": "Union Berlin",
+   "p_home": 0.4991,
+   "p_draw": 0.2358,
+   "p_away": 0.2651,
+   "model": "XGBoost",
+   "updated": "2026-12-12T21:08:24"
+  },
+  {
+   "id": 24,
+   "fixture_date": "2026-12-12",
+   "kickoff": "17:30",
+   "home": "M'gladbach",
+   "away": "Ein Frankfurt",
+   "p_home": 0.3166,
+   "p_draw": 0.1701,
+   "p_away": 0.5133,
+   "model": "XGBoost",
+   "updated": "2026-12-12T21:08:24"
+  },
+  {
+   "id": 25,
+   "fixture_date": "2026-12-13",
+   "kickoff": "14:30",
+   "home": "Mainz",
+   "away": "Freiburg",
+   "p_home": 0.3555,
+   "p_draw": 0.2218,
+   "p_away": 0.4227,
+   "model": "XGBoost",
+   "updated": "2026-12-12T21:08:24"
+  },
+  {
+   "id": 26,
+   "fixture_date": "2026-12-13",
+   "kickoff": "16:30",
+   "home": "Hoffenheim",
+   "away": "Bayern Munich",
+   "p_home": 0.2655,
+   "p_draw": 0.2605,
+   "p_away": 0.474,
+   "model": "XGBoost",
+   "updated": "2026-12-12T21:08:24"
+  },
+  {
+   "id": 27,
+   "fixture_date": "2026-12-13",
+   "kickoff": "18:30",
+   "home": "Werder Bremen",
+   "away": "Leverkusen",
+   "p_home": 0.2633,
+   "p_draw": 0.3311,
+   "p_away": 0.4056,
+   "model": "XGBoost",
+   "updated": "2026-12-12T21:08:24"
+  }
+ ]
+}

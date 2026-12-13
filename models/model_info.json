@@ -1,0 +1,57 @@
+{
+  "trained_on_matches": 720,
+  "trained_up_to": "2026-12-06",
+  "params": {
+    "Logistic Regression": {
+      "C": 0.01
+    },
+    "Random Forest": {
+      "n_estimators": 500,
+      "max_depth": 5,
+      "min_samples_leaf": 1
+    },
+    "XGBoost": {
+      "n_estimators": 100,
+      "max_depth": 2,
+      "learning_rate": 0.03
+    }
+  },
+  "feature_columns": [
+    "home_mp",
+    "home_w",
+    "home_d",
+    "home_l",
+    "home_gs",
+    "home_gc",
+    "home_gd",
+    "home_home_ppg",
+    "home_away_ppg",
+    "home_form5",
+    "away_mp",
+    "away_w",
+    "away_d",
+    "away_l",
+    "away_gs",
+    "away_gc",
+    "away_gd",
+    "away_home_ppg",
+    "away_away_ppg",
+    "away_form5",
+    "diff_mp",
+    "diff_w",
+    "diff_d",
+    "diff_l",
+    "diff_gs",
+    "diff_gc",
+    "diff_gd",
+    "diff_home_ppg",
+    "diff_away_ppg",
+    "diff_form5",
+    "h2h"
+  ],
+  "class_order": [
+    "H",
+    "D",
+    "A"
+  ]
+}

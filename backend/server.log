@@ -1,0 +1,13 @@
+[backend] "GET /api/health HTTP/1.1" 200 -
+[backend] "GET /api/models HTTP/1.1" 200 -
+[backend] "GET /api/predictions HTTP/1.1" 200 -
+[backend] "GET /api/predictions?model=all HTTP/1.1" 200 -
+[backend] "GET /api/predictions/1 HTTP/1.1" 200 -
+[backend] "GET /api/health HTTP/1.1" 200 -
+[backend] "GET /api/predictions HTTP/1.1" 200 -
+[backend] "GET /api/predictions HTTP/1.1" 200 -
+[backend] "GET /api/predictions/24 HTTP/1.1" 200 -
+[backend] "GET /api/predictions HTTP/1.1" 200 -
+[backend] "GET /api/models HTTP/1.1" 200 -
+[backend] "GET /api/predictions HTTP/1.1" 200 -
+[backend] "GET /api/predictions/19 HTTP/1.1" 200 -

@@ -1,0 +1,8 @@
+{
+  "fixtures_tested": 163,
+  "failures": 0,
+  "max_abs_difference": 0.0,
+  "passed": true,
+  "details": [],
+  "method": "For each sampled fixture, all matches dated on or after the fixture date were removed, the 31 inputs were recomputed with a separate slow implementation, and compared with the stored values (tolerance 1e-9)."
+}

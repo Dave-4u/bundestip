@@ -1,0 +1,31 @@
+run,model,actual,pred_H,pred_D,pred_A
+expanding,Logistic Regression,H,40,0,13
+expanding,Logistic Regression,D,17,0,7
+expanding,Logistic Regression,A,15,1,15
+expanding,Random Forest,H,39,0,14
+expanding,Random Forest,D,16,0,8
+expanding,Random Forest,A,15,0,16
+expanding,XGBoost,H,41,0,12
+expanding,XGBoost,D,16,0,8
+expanding,XGBoost,A,14,1,16
+expanding,Baseline: always home win,H,53,0,0
+expanding,Baseline: always home win,D,24,0,0
+expanding,Baseline: always home win,A,31,0,0
+expanding,Baseline: bookmaker favourite,H,42,0,11
+expanding,Baseline: bookmaker favourite,D,15,0,9
+expanding,Baseline: bookmaker favourite,A,13,0,18
+fixed,Logistic Regression,H,40,0,13
+fixed,Logistic Regression,D,16,0,8
+fixed,Logistic Regression,A,12,0,19
+fixed,Random Forest,H,35,0,18
+fixed,Random Forest,D,15,0,9
+fixed,Random Forest,A,14,1,16
+fixed,XGBoost,H,39,0,14
+fixed,XGBoost,D,16,0,8
+fixed,XGBoost,A,13,1,17
+fixed,Baseline: always home win,H,53,0,0
+fixed,Baseline: always home win,D,24,0,0
+fixed,Baseline: always home win,A,31,0,0
+fixed,Baseline: bookmaker favourite,H,42,0,11
+fixed,Baseline: bookmaker favourite,D,15,0,9
+fixed,Baseline: bookmaker favourite,A,13,0,18

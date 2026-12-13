@@ -1,0 +1,28 @@
+fixture_date,kickoff,home,away,pH,pD,pA,model,updated
+2026-12-11,19:30,Hamburg,Schalke 04,0.5916,0.2136,0.1948,Logistic Regression,2026-12-12T21:08:24
+2026-12-12,14:30,Dortmund,Augsburg,0.4869,0.2615,0.2516,Logistic Regression,2026-12-12T21:08:24
+2026-12-12,14:30,FC Koln,RB Leipzig,0.2375,0.2561,0.5064,Logistic Regression,2026-12-12T21:08:24
+2026-12-12,14:30,Paderborn,Elversberg,0.3731,0.2682,0.3587,Logistic Regression,2026-12-12T21:08:24
+2026-12-12,14:30,Stuttgart,Union Berlin,0.5695,0.2119,0.2186,Logistic Regression,2026-12-12T21:08:24
+2026-12-12,17:30,M'gladbach,Ein Frankfurt,0.2732,0.2198,0.5071,Logistic Regression,2026-12-12T21:08:24
+2026-12-13,14:30,Mainz,Freiburg,0.3298,0.2488,0.4214,Logistic Regression,2026-12-12T21:08:24
+2026-12-13,16:30,Hoffenheim,Bayern Munich,0.2133,0.2242,0.5625,Logistic Regression,2026-12-12T21:08:24
+2026-12-13,18:30,Werder Bremen,Leverkusen,0.3903,0.2781,0.3316,Logistic Regression,2026-12-12T21:08:24
+2026-12-11,19:30,Hamburg,Schalke 04,0.5991,0.2024,0.1984,Random Forest,2026-12-12T21:08:24
+2026-12-12,14:30,Dortmund,Augsburg,0.5463,0.2161,0.2376,Random Forest,2026-12-12T21:08:24
+2026-12-12,14:30,FC Koln,RB Leipzig,0.2248,0.3042,0.471,Random Forest,2026-12-12T21:08:24
+2026-12-12,14:30,Paderborn,Elversberg,0.4142,0.2636,0.3222,Random Forest,2026-12-12T21:08:24
+2026-12-12,14:30,Stuttgart,Union Berlin,0.5229,0.2575,0.2196,Random Forest,2026-12-12T21:08:24
+2026-12-12,17:30,M'gladbach,Ein Frankfurt,0.3133,0.2104,0.4762,Random Forest,2026-12-12T21:08:24
+2026-12-13,14:30,Mainz,Freiburg,0.3286,0.2223,0.4491,Random Forest,2026-12-12T21:08:24
+2026-12-13,16:30,Hoffenheim,Bayern Munich,0.1804,0.2691,0.5505,Random Forest,2026-12-12T21:08:24
+2026-12-13,18:30,Werder Bremen,Leverkusen,0.3047,0.2826,0.4127,Random Forest,2026-12-12T21:08:24
+2026-12-11,19:30,Hamburg,Schalke 04,0.5696,0.1963,0.234,XGBoost,2026-12-12T21:08:24
+2026-12-12,14:30,Dortmund,Augsburg,0.5478,0.2644,0.1878,XGBoost,2026-12-12T21:08:24
+2026-12-12,14:30,FC Koln,RB Leipzig,0.22,0.3403,0.4397,XGBoost,2026-12-12T21:08:24
+2026-12-12,14:30,Paderborn,Elversberg,0.3598,0.3178,0.3225,XGBoost,2026-12-12T21:08:24
+2026-12-12,14:30,Stuttgart,Union Berlin,0.4991,0.2358,0.2651,XGBoost,2026-12-12T21:08:24
+2026-12-12,17:30,M'gladbach,Ein Frankfurt,0.3166,0.1701,0.5133,XGBoost,2026-12-12T21:08:24
+2026-12-13,14:30,Mainz,Freiburg,0.3555,0.2218,0.4227,XGBoost,2026-12-12T21:08:24
+2026-12-13,16:30,Hoffenheim,Bayern Munich,0.2655,0.2605,0.474,XGBoost,2026-12-12T21:08:24
+2026-12-13,18:30,Werder Bremen,Leverkusen,0.2633,0.3311,0.4056,XGBoost,2026-12-12T21:08:24

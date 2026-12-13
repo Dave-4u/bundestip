@@ -1,0 +1,53 @@
+{
+  "recorded_at": "2026-12-12 21:13 WAT (UTC+1)",
+  "hardware": {
+    "cpu": "Intel(R) Xeon(R) Processor (virtual machine), 8 vCPUs",
+    "ram": "16 GB (16,386,408 kB)",
+    "disk": "125 GB volume for /workspace",
+    "gpu": "none used",
+    "kvm": "not available (/dev/kvm missing), so no Android emulator could run"
+  },
+  "operating_system": "Debian GNU/Linux 13 (trixie), Linux kernel 6.12.115, x86_64",
+  "python": {
+    "version": "3.13.5",
+    "packages": {
+      "pandas": "3.1.2",
+      "numpy": "2.5.5",
+      "scikit-learn": "1.10.0",
+      "xgboost": "3.4.1",
+      "matplotlib": "3.11.2",
+      "joblib": "1.6.0",
+      "scipy": "1.18.1"
+    }
+  },
+  "backend": {
+    "software": "Python 3.13.5 standard library only: http.server (ThreadingHTTPServer) and sqlite3 (SQLite 3.46.1)",
+    "port": 8000
+  },
+  "android": {
+    "language": "Kotlin 2.0.21 (Kotlin Gradle plugin, with the Compose compiler plugin 2.0.21)",
+    "ui": "Jetpack Compose (Compose BOM 2024.12.01), Material 3",
+    "gradle": "8.11.1 (wrapper)",
+    "android_gradle_plugin": "8.7.3",
+    "jdk": "Eclipse Temurin OpenJDK 17.0.20.1",
+    "compileSdk": 35,
+    "targetSdk": 35,
+    "minSdk": 26,
+    "sdk_platform": "android-35 (revision 2)",
+    "build_tools_installed": [
+      "34.0.0",
+      "35.0.0"
+    ],
+    "platform_tools": "37.0.1",
+    "cmdline_tools_sdkmanager": "12.0",
+    "other_libraries": [
+      "androidx.core:core-ktx 1.15.0",
+      "androidx.activity:activity-compose 1.9.3",
+      "androidx.lifecycle viewmodel/runtime compose 2.8.7",
+      "kotlinx-coroutines-android 1.9.0"
+    ],
+    "network_and_json": "java.net.HttpURLConnection and org.json (both built into Android); no extra HTTP library",
+    "screenshot_testing": "Robolectric 4.14.1 (native graphics mode, simulated Android 14 / SDK 34, 411x891 dp at xxhdpi) with androidx.compose.ui:ui-test-junit4, JUnit 4.13.2",
+    "apk": "android/app/build/outputs/apk/debug/app-debug.apk (9,501,666 bytes, debug build)"
+  }
+}
